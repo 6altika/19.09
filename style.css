@@ -1,18 +1,16 @@
 body {
-    display: flex;                
+    display: flex;
     flex-direction: column;
     min-height: 100vh;
     font-family: 'Roboto', sans-serif;
-    font-size: 16px;
-    font-weight: 400;
     background-color: #f5f6f7;
 }
 
 header {
-    align-self: center;         
+    align-self: center;
     box-sizing: border-box;
     width: 100%;
-    max-width: 760px;        
+    max-width: 760px;
     text-align: center;
     padding: 30px 30px 25px;
     background-color: white;
@@ -27,8 +25,6 @@ nav ul {
 }
 
 nav li {
-    margin: 0;
-    padding: 0;
     width: 150px;
     line-height: 30px;
     border-radius: 15px;
@@ -42,10 +38,9 @@ nav a {
     color: #111;
 }
 
-
 main {
     align-self: center;
-    flex: 1;                       
+    flex: 1;
     box-sizing: border-box;
     width: 100%;
     max-width: 760px;
@@ -53,14 +48,10 @@ main {
     background-color: white;
 }
 
-
 footer {
-    margin: 0;
-    padding: 30px 30px;
+    padding: 30px;
     background-color: black;
     color: white;
-    font-size: 16px;
-    font-weight: 400;
 }
 
 footer p {
@@ -70,10 +61,8 @@ footer p {
 
 footer a {
     text-decoration: none;
-    font-size: 16px;
     color: white;
 }
-
 
 .dishes {
     display: grid;
@@ -90,6 +79,10 @@ footer a {
     filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
 }
 
+.dish:hover,
+.dish.selected {
+    outline: 2px solid tomato;
+}
 
 .dish img {
     width: 100%;
@@ -99,7 +92,7 @@ footer a {
 }
 
 .dish-weight {
-    margin: auto 0 0;          
+    margin: auto 0 0;
     padding-top: 15px;
     color: gray;
 }
@@ -117,6 +110,17 @@ footer a {
     background-color: #d1d1d1;
 }
 
+.order-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.order-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 
 @media (max-width: 800px) {
     nav ul {
@@ -129,17 +133,13 @@ footer a {
 }
 
 @media (max-width: 600px) {
-    header h1 {
-        text-align: center;
-    }
-
     nav ul {
         flex-direction: column;
         align-items: center;
     }
 
-
-    .dishes {
+    .dishes,
+    .order-columns {
         grid-template-columns: 1fr;
     }
 }
