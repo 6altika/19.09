@@ -122,6 +122,50 @@ footer a {
     gap: 10px;
 }
 
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0 20px;
+}
+
+.filters button {
+    padding: 9px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f1eee9;
+    color: #111;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.filters button:hover {
+    background-color: #d1d1d1;
+}
+
+.filters button.active {
+    background-color: tomato;
+    color: white;
+}
+
+
+@media (max-width: 600px) {
+
+    .filters {
+        gap: 7px;
+    }
+
+    .filters button {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+
+}
+
+
 @media (max-width: 800px) {
     nav ul {
         justify-content: space-between;
