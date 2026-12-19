@@ -1,5 +1,5 @@
 @echo off
 cd /d "%~dp0"
-set "PATH=%LOCALAPPDATA%\Programs\nodejs;%PATH%"
-node server.js
+title Python - Lab 8 - http://127.0.0.1:8008
+py -3 -u server.py
 pause

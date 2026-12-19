@@ -14,7 +14,7 @@
     <ul>
         <li><a href="#onas">О нас</a></li>
         <li><a href="#sobratlanch">Собрать ланч</a></li>
-        <li><a href="#zakazy">Заказы</a></li>
+        <li><a href="checkout.html">Оформить заказ</a></li>
         <li><a href="#kont">Контакты</a></li>
     </ul>
 </nav>
@@ -163,45 +163,7 @@
 </section>
 
 
-    <section id="zakazy">
-      <h2>Сделать заказ</h2>
-      <form id="order-form" action="https://httpbin.org/post" method="post">
-        <div class="order-columns">
-
-          <div class="order-column">
-            <h3>Ваш заказ</h3>
-            <div id="order-summary"></div>
-            <label for="comment">Комментарии к заказу</label>
-            <textarea id="comment" name="comment" rows="6"></textarea>
-          </div>
-
-          <div class="order-column">
-            <h3>Ваши данные</h3>
-            <label for="name">Имя</label>
-            <input type="text" id="name" name="name" required>
-
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
-
-            <label><input type="checkbox" name="subscribe" checked> Получать информацию о скидках и акциях</label>
-
-            <label for="phone">Номер телефона</label>
-            <input type="tel" id="phone" name="phone" required>
-
-            <label for="address">Адрес доставки</label>
-            <input type="text" id="address" name="address" required>
-            <p><em>Доставка осуществляется только по Москве</em></p>
-
-            <p>Время доставки:</p>
-            <label><input type="radio" name="delivery_type" value="asap" checked> Как можно скорее</label>
-            <label><input type="radio" name="delivery_type" value="scheduled"> К указанному времени</label>
-            <input type="time" name="delivery_time">
-          </div>
-
-        </div>
-        <button type="submit" class="dish-button">Отправить</button>
-      </form>
-    </section>
+    <aside id="checkout-panel" hidden><strong id="total"></strong> <a id="checkout-link">Перейти к оформлению</a></aside>
 </main>
 
 <footer id="kont">
@@ -215,3 +177,4 @@
 <script src="validation.js"></script>
 </body>
 </html>
+

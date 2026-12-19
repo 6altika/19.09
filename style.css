@@ -258,3 +258,14 @@ footer a {
         grid-template-columns: 1fr;
     }
 }
+#checkout-panel {
+    position: sticky;
+    bottom: 0;
+    padding: 16px;
+    background: white;
+    border: 1px solid #ccc;
+    text-align: center;
+    z-index: 2;
+}
+#checkout-link { margin-left: 16px; }
+#checkout-link[aria-disabled="true"] { color: #666; }

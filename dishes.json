@@ -6,7 +6,8 @@
     "category": "soup",
     "kind": "veg",
     "count": "350 г",
-    "image": "/images/gaspacho.jpg"
+    "image": "/images/gaspacho.jpg",
+    "id": 1
   },
   {
     "keyword": "mushroom-soup",
@@ -15,7 +16,8 @@
     "category": "soup",
     "kind": "veg",
     "count": "330 г",
-    "image": "/images/grib.jpg"
+    "image": "/images/grib.jpg",
+    "id": 2
   },
   {
     "keyword": "norwegian-soup",
@@ -24,7 +26,8 @@
     "category": "soup",
     "kind": "fish",
     "count": "330 г",
-    "image": "/images/norv.jpg"
+    "image": "/images/norv.jpg",
+    "id": 3
   },
   {
     "keyword": "fish-soup",
@@ -33,7 +36,8 @@
     "category": "soup",
     "kind": "fish",
     "count": "350 г",
-    "image": "/images/yxa.jpg"
+    "image": "/images/yxa.jpg",
+    "id": 4
   },
   {
     "keyword": "borscht",
@@ -42,7 +46,8 @@
     "category": "soup",
     "kind": "meat",
     "count": "350 г",
-    "image": "/images/borsht.jpg"
+    "image": "/images/borsht.jpg",
+    "id": 5
   },
   {
     "keyword": "meat-solyanka",
@@ -51,7 +56,8 @@
     "category": "soup",
     "kind": "meat",
     "count": "350 г",
-    "image": "/images/solyankamyas.jpg"
+    "image": "/images/solyankamyas.jpg",
+    "id": 6
   },
   {
     "keyword": "fried-potatoes",
@@ -60,7 +66,8 @@
     "category": "main",
     "kind": "veg",
     "count": "250 г",
-    "image": "/images/kartox.jpg"
+    "image": "/images/kartox.jpg",
+    "id": 7
   },
   {
     "keyword": "lasagna",
@@ -69,7 +76,8 @@
     "category": "main",
     "kind": "meat",
     "count": "310 г",
-    "image": "/images/laz.jpg"
+    "image": "/images/laz.jpg",
+    "id": 8
   },
   {
     "keyword": "chicken-cutlets",
@@ -78,7 +86,8 @@
     "category": "main",
     "kind": "meat",
     "count": "280 г",
-    "image": "/images/kotlet.jpg"
+    "image": "/images/kotlet.jpg",
+    "id": 9
   },
   {
     "keyword": "salmon-steak",
@@ -87,7 +96,8 @@
     "category": "main",
     "kind": "fish",
     "count": "250 г",
-    "image": "/images/steiklosos.jpg"
+    "image": "/images/steiklosos.jpg",
+    "id": 10
   },
   {
     "keyword": "fish-cutlets",
@@ -96,7 +106,8 @@
     "category": "main",
     "kind": "fish",
     "count": "280 г",
-    "image": "/images/ribaris.jpg"
+    "image": "/images/ribaris.jpg",
+    "id": 11
   },
   {
     "keyword": "vegetable-risotto",
@@ -105,7 +116,8 @@
     "category": "main",
     "kind": "veg",
     "count": "300 г",
-    "image": "/images/ovojnoerisotto.jpg"
+    "image": "/images/ovojnoerisotto.jpg",
+    "id": 12
   },
   {
     "keyword": "greek-salad",
@@ -114,7 +126,8 @@
     "category": "starter",
     "kind": "veg",
     "count": "220 г",
-    "image": "/images/grechsalat.jpg"
+    "image": "/images/grechsalat.jpg",
+    "id": 13
   },
   {
     "keyword": "caesar-salad",
@@ -123,7 +136,8 @@
     "category": "starter",
     "kind": "meat",
     "count": "230 г",
-    "image": "/images/cezar.jpg"
+    "image": "/images/cezar.jpg",
+    "id": 14
   },
   {
     "keyword": "shrimp-salad",
@@ -132,7 +146,8 @@
     "category": "starter",
     "kind": "fish",
     "count": "220 г",
-    "image": "/images/salatkrevet.jpg"
+    "image": "/images/salatkrevet.jpg",
+    "id": 15
   },
   {
     "keyword": "vegetable-salad",
@@ -141,7 +156,8 @@
     "category": "starter",
     "kind": "veg",
     "count": "200 г",
-    "image": "/images/ovojsalat.jpg"
+    "image": "/images/ovojsalat.jpg",
+    "id": 16
   },
   {
     "keyword": "bruschetta",
@@ -150,7 +166,8 @@
     "category": "starter",
     "kind": "veg",
     "count": "180 г",
-    "image": "/images/bryskettomat.jpg"
+    "image": "/images/bryskettomat.jpg",
+    "id": 17
   },
   {
     "keyword": "avocado-toast",
@@ -159,7 +176,8 @@
     "category": "starter",
     "kind": "veg",
     "count": "170 г",
-    "image": "/images/avokado.jpg"
+    "image": "/images/avokado.jpg",
+    "id": 18
   },
   {
     "keyword": "orange-juice",
@@ -168,7 +186,8 @@
     "category": "drink",
     "kind": "cold",
     "count": "300 мл",
-    "image": "/images/apels.jpg"
+    "image": "/images/apels.jpg",
+    "id": 19
   },
   {
     "keyword": "apple-juice",
@@ -177,7 +196,8 @@
     "category": "drink",
     "kind": "cold",
     "count": "300 мл",
-    "image": "/images/yablok.jpg"
+    "image": "/images/yablok.jpg",
+    "id": 20
   },
   {
     "keyword": "carrot-juice",
@@ -186,7 +206,8 @@
     "category": "drink",
     "kind": "cold",
     "count": "300 мл",
-    "image": "/images/morkov.jpg"
+    "image": "/images/morkov.jpg",
+    "id": 21
   },
   {
     "keyword": "tea",
@@ -195,7 +216,8 @@
     "category": "drink",
     "kind": "hot",
     "count": "300 мл",
-    "image": "/images/chaichern.jpg"
+    "image": "/images/chaichern.jpg",
+    "id": 22
   },
   {
     "keyword": "coffee",
@@ -204,7 +226,8 @@
     "category": "drink",
     "kind": "hot",
     "count": "250 мл",
-    "image": "/images/kapychino.jpg"
+    "image": "/images/kapychino.jpg",
+    "id": 23
   },
   {
     "keyword": "cocoa",
@@ -213,7 +236,8 @@
     "category": "drink",
     "kind": "hot",
     "count": "250 мл",
-    "image": "/images/kakao.jpg"
+    "image": "/images/kakao.jpg",
+    "id": 24
   },
   {
     "keyword": "macarons",
@@ -222,7 +246,8 @@
     "category": "dessert",
     "kind": "small",
     "count": "80 г",
-    "image": "/images/makaron.jpg"
+    "image": "/images/makaron.jpg",
+    "id": 25
   },
   {
     "keyword": "cookie",
@@ -231,7 +256,8 @@
     "category": "dessert",
     "kind": "small",
     "count": "70 г",
-    "image": "/images/pechenie.jpg"
+    "image": "/images/pechenie.jpg",
+    "id": 26
   },
   {
     "keyword": "ice-cream",
@@ -240,7 +266,8 @@
     "category": "dessert",
     "kind": "small",
     "count": "100 г",
-    "image": "/images/morojeno.jpg"
+    "image": "/images/morojeno.jpg",
+    "id": 27
   },
   {
     "keyword": "cheesecake",
@@ -249,7 +276,8 @@
     "category": "dessert",
     "kind": "medium",
     "count": "150 г",
-    "image": "/images/chizkeyk.jpg"
+    "image": "/images/chizkeyk.jpg",
+    "id": 28
   },
   {
     "keyword": "tiramisu",
@@ -258,7 +286,8 @@
     "category": "dessert",
     "kind": "medium",
     "count": "160 г",
-    "image": "/images/tiramisy.jpg"
+    "image": "/images/tiramisy.jpg",
+    "id": 29
   },
   {
     "keyword": "big-cake",
@@ -267,6 +296,7 @@
     "category": "dessert",
     "kind": "large",
     "count": "300 г",
-    "image": "/images/tort.jpg"
+    "image": "/images/tort.jpg",
+    "id": 30
   }
 ]
