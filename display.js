@@ -5,7 +5,7 @@ function createCard(dish) {
     card.setAttribute('data-dish', dish.keyword);
     card.setAttribute('data-kind', dish.kind);
 
-  const image = `<img src="images/${dish.image}.jpg" alt="${dish.name}">`;
+  const image = `<img src="${dish.image}" alt="${dish.name}">`;
 
     card.innerHTML = `
         ${image}
@@ -19,7 +19,7 @@ function createCard(dish) {
 
 // Отображение блюд
 function showDishes() {
-    const containers = document.querySelectorAll('.dishes');
+    const containers = document.querySelectorAll('.dishes[data-category]');
     containers.forEach(function(container) {
         const category = container.dataset.category;
         const list = dishes.filter(function(dish) {
@@ -62,4 +62,5 @@ document.addEventListener('click', function(event) {
 });
 
 // Запуск отображения блюд
-showDishes();
+document.addEventListener('DOMContentLoaded', loadDishes);
+
