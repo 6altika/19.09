@@ -1,1 +1,2 @@
-const localApiKey = '00000000-0000-4000-8000-000000000000';
+//обращение
+const localApiKey = 'd2c0e2f5-c56e-4ac2-a389-a8286c2f095b';
